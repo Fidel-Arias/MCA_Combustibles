@@ -1,0 +1,9 @@
+Flask
+flask-cors
+python-dotenv
+flask-smorest
+marshmallow
+mongoengine
+flask-mongoengine
+flask-jwt-extended
+flask-jwt-extended
